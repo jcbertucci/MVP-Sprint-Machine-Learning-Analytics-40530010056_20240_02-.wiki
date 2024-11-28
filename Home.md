@@ -4,6 +4,54 @@
 ## Objetivo
 Classificação Sentimental: Prever se uma avaliação é positiva ou negativa com base no texto da avaliação.
 
+
+### Qual é a descrição do problema?
+O problema é realizar a Classificação Sentimental das avaliações de clientes de calçados da Amazon. O objetivo é prever se uma avaliação é positiva ou negativa, utilizando o texto da avaliação como entrada para o modelo. A solução será útil para automatizar a análise de sentimentos, ajudando empresas a entender melhor a percepção dos clientes sobre seus produtos.<br>
+***
+
+### Premissas e Hipóteses:
+1.Premissas:
+Avaliações com palavras de conotação positiva, como "bom", "ótimo", "perfeito", tendem a ser classificadas como positivas.
+Avaliações que contêm palavras de conotação negativa, como "ruim", "defeituoso", "horrível", tendem a ser classificadas como negativas.
+A nota da avaliação (review_rating) está correlacionada com o sentimento expresso no texto. Por exemplo:
+Notas altas (4 e 5) indicam avaliações positivas.
+Notas baixas (1 e 2) indicam avaliações negativas.
+
+2.Hipóteses:
+O texto da avaliação contém informações suficientes para prever o sentimento, mesmo sem considerar outros atributos.
+O dataset pode conter ruídos, como textos neutros (sem emoção clara) ou avaliações sarcásticas, que podem confundir o modelo.
+A presença de múltiplos idiomas pode impactar a precisão do modelo, especialmente se o pré-processamento não for multilíngue.
+***
+### Restrições:
+
+O dataset contém avaliações em diversos idiomas, o que pode exigir tradução ou o uso de modelos multilíngues.
+Apenas o texto da avaliação será usado como entrada para o modelo, ignorando atributos como "nota" para evitar viés explícito.
+A classificação será binária:
+Avaliações com nota ≥ 4 serão consideradas positivas.
+Avaliações com nota ≤ 2 serão consideradas negativas.
+Avaliações com nota 3 serão descartadas por serem ambíguas (neutras).
+É necessário lidar com o desbalanceamento de classes, já que geralmente há mais avaliações positivas do que negativas.
+***
+### Descrição do Dataset:
+
+Tamanho: O dataset contém informações sobre avaliações de produtos de calçados vendidos na Amazon.
+Atributos principais:
+url: Link para o produto.
+Nome do produto: Nome do calçado avaliado.
+Nome do avaliador: Nome da pessoa que escreveu a avaliação.
+título da avaliação: Um resumo ou título da avaliação.
+texto da avaliação: Texto completo contendo a opinião do cliente sobre o produto.
+nota: Nota numérica dada pelo cliente (de 1 a 5).
+compra verificada: Indica se a compra foi confirmada (1 = sim, 0 = não).
+data avaliação: Data em que a avaliação foi feita.
+votos úteis: Número de pessoas que consideraram a avaliação útil.
+uniq_id: Identificador único para cada avaliação.
+data extração: Data em que os dados foram coletados.
+Características adicionais:
+O atributo texto da avaliação será a principal entrada para o modelo.
+Os atributos nota e compra verificada poderão ser usados para criar ou validar os rótulos (positivo/negativo).
+A presença de textos em múltiplos idiomas exigirá atenção especial no pré-processamento.
+***
 ### Nesta documentação você poderá navegar detalhadamente no pipeline,  terá acesso ao **Código Comentado**, ao  **Notebook** e **Código Completo**.<br>
  O Pipeline feito no **Databricks Community**.<br> Possui: COLETA, MODELAGEM, CARGA E ANÁLISE.<br>
 ***
