@@ -1,9 +1,8 @@
-# MVP - Engenharia de Dados 
-## Análise de Churn de Clientes
+# MVP - Machine Learning e Deep Learning
+## Análise de Sentimentos das Avaliações:
 
 ## Objetivo
-Identificar os fatores que influenciam o churn e prever quais clientes têm maior probabilidade de cancelar suas assinaturas.
-
+Classificação Sentimental: Prever se uma avaliação é positiva ou negativa com base no texto da avaliação.
 
 ### Nesta documentação você poderá navegar detalhadamente no pipeline,  terá acesso ao **Código Comentado**, ao  **Notebook** e **Código Completo**.<br>
  O Pipeline feito no **Databricks Community**.<br> Possui: COLETA, MODELAGEM, CARGA E ANÁLISE.<br>
